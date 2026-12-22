@@ -1,0 +1,68 @@
+/* ==================================
+   SHOPWISE AI - DESIGN SYSTEM
+   ================================== */
+
+:root {
+
+    --warm-porcelain: #F3EFE6;
+
+    --warm-sand: #D9BDA3;
+
+    --charcoal: #30333A;
+
+    --soft-border: #E2DDD4;
+
+    --white: #FFFFFF;
+}
+
+
+/* Main Background */
+
+body {
+
+    background-color: var(--warm-porcelain);
+
+    color: var(--charcoal);
+
+}
+
+
+/* Cards */
+
+.custom-card {
+
+    background-color: var(--white);
+
+    border: 1px solid var(--soft-border);
+
+    border-radius: 14px;
+
+    padding: 20px;
+
+}
+
+
+/* Buttons */
+
+.custom-button {
+
+    background-color: var(--warm-sand);
+
+    color: var(--charcoal);
+
+    border-radius: 10px;
+
+    padding: 10px 18px;
+
+    border: none;
+
+}
+
+
+/* Headings */
+
+h1, h2, h3 {
+
+    color: var(--charcoal);
+
+}
