@@ -1,0 +1,10 @@
+
+product_id,product_name,category,brand,price,rating,stock,seller,delivery_days,warranty_months,specifications
+P001,Wireless Mouse,Electronics,Logitech,799,4.5,45,TechStore,3,12,Wireless 2.4GHz; USB receiver; 1600 DPI
+P002,Bluetooth Headphones,Electronics,Boat,1499,4.2,20,AudioWorld,4,12,Bluetooth 5.3; 40-hour battery; Noise isolation
+P003,Mechanical Keyboard,Electronics,Redragon,2499,4.6,12,TechStore,5,12,Mechanical switches; RGB lighting; USB
+P004,USB-C Charger,Accessories,Anker,999,4.4,60,GadgetHub,2,6,30W fast charging; USB-C; Compact design
+P005,Laptop Stand,Accessories,Portronics,599,4.1,35,GadgetHub,3,6,Adjustable height; Aluminium; Foldable
+P006,Smart Watch,Electronics,Noise,1999,4.0,18,SmartDeals,4,12,Heart rate monitor; Bluetooth; Fitness tracking
+P007,Wireless Mouse,Electronics,HP,899,4.3,30,OfficeMart,2,12,Wireless; USB receiver; Ergonomic design
+P008,Bluetooth Headphones,Electronics,Sony,2999,4.7,10,AudioWorld,3,12,Bluetooth; 30-hour battery; Noise cancellation

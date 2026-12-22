@@ -1,0 +1,7 @@
+
+order_id,customer_id,product_id,product_name,quantity,order_status,tracking_status
+ORD1001,CUST01,P001,Wireless Mouse,1,Shipped,In Transit
+ORD1002,CUST02,P002,Bluetooth Headphones,2,Processing,Not Dispatched
+ORD1003,CUST03,P003,Mechanical Keyboard,1,Delivered,Delivered
+ORD1004,CUST04,P004,USB-C Charger,3,Shipped,Out for Delivery
+ORD1005,CUST05,P005,Laptop Stand,1,Cancelled,Cancelled
