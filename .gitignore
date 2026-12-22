@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Generated vector database
+data/vector_store/
+
+# Runtime logs
+reports/audit_log.jsonl
+reports/human_review_queue.jsonl
