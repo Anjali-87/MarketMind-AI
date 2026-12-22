@@ -1,0 +1,85 @@
+product_id,product_name,category,seller_id,unit_price_inr,cost_price_inr,product_rating
+P0001,Wireless Mouse,Electronics,S024,4003.06,2765.6,4.3
+P0002,Bluetooth Speaker,Electronics,S018,5599.82,4251.12,3.9
+P0003,USB-C Charger,Electronics,S019,7456.75,4641.58,4.7
+P0004,Smart Watch,Electronics,S003,7500.97,4690.44,3.9
+P0005,Laptop Stand,Electronics,S019,6790.72,4853.94,3.8
+P0006,Webcam,Electronics,S011,402.99,241.43,3.4
+P0007,Power Bank,Electronics,S011,7209.82,4509.8,4.2
+P0008,Headphones,Electronics,S018,7937.95,4387.63,4.9
+P0009,Wireless Mouse 9,Electronics,S024,906.67,598.16,4.1
+P0010,Bluetooth Speaker 10,Electronics,S016,2275.87,1648.63,4.0
+P0011,USB-C Charger 11,Electronics,S003,7166.46,4510.88,3.8
+P0012,Smart Watch 12,Electronics,S022,2302.25,1627.74,3.9
+P0013,Storage Box,Home & Kitchen,S014,4847.66,3970.67,4.1
+P0014,Coffee Mug,Home & Kitchen,S015,3262.52,2033.03,3.5
+P0015,Mixer Grinder,Home & Kitchen,S007,1216.8,772.91,4.5
+P0016,Desk Lamp,Home & Kitchen,S023,8564.27,5138.48,3.4
+P0017,Water Bottle,Home & Kitchen,S024,4434.16,3144.66,4.5
+P0018,Cookware Set,Home & Kitchen,S004,5430.6,4207.68,3.6
+P0019,Bedsheet,Home & Kitchen,S010,3342.8,1851.31,4.1
+P0020,Air Fryer,Home & Kitchen,S002,2576.66,1802.13,4.4
+P0021,Storage Box 9,Home & Kitchen,S025,1266.57,864.48,4.7
+P0022,Coffee Mug 10,Home & Kitchen,S016,5229.47,3552.13,3.7
+P0023,Mixer Grinder 11,Home & Kitchen,S009,8693.65,6990.45,4.0
+P0024,Desk Lamp 12,Home & Kitchen,S013,7424.72,5069.39,4.2
+P0025,Cotton T-Shirt,Fashion,S005,6224.09,3673.98,4.1
+P0026,Jeans,Fashion,S008,2837.94,1651.63,4.5
+P0027,Running Shoes,Fashion,S020,5514.91,3369.25,4.0
+P0028,Backpack,Fashion,S015,4136.05,2606.89,4.2
+P0029,Kurta,Fashion,S019,3944.14,2830.62,4.2
+P0030,Sunglasses,Fashion,S025,6698.79,4060.15,3.4
+P0031,Hoodie,Fashion,S006,5993.79,3684.76,4.1
+P0032,Handbag,Fashion,S014,1534.31,1030.5,4.2
+P0033,Cotton T-Shirt 9,Fashion,S008,2726.64,1711.75,3.6
+P0034,Jeans 10,Fashion,S003,7756.52,5705.65,4.8
+P0035,Running Shoes 11,Fashion,S021,7121.28,5050.72,4.6
+P0036,Backpack 12,Fashion,S004,1899.7,1324.15,4.3
+P0037,Face Wash,Beauty,S005,8188.44,4661.52,3.3
+P0038,Moisturizer,Beauty,S024,2871.36,2218.25,4.8
+P0039,Shampoo,Beauty,S015,4035.51,2969.91,4.4
+P0040,Sunscreen,Beauty,S017,8491.68,5908.47,3.9
+P0041,Lip Balm,Beauty,S014,5441.62,4072.1,4.2
+P0042,Body Lotion,Beauty,S008,377.9,305.99,4.7
+P0043,Hair Oil,Beauty,S001,5239.51,4295.79,4.3
+P0044,Perfume,Beauty,S002,2534.17,1915.93,3.4
+P0045,Face Wash 9,Beauty,S015,4741.83,3780.85,3.4
+P0046,Moisturizer 10,Beauty,S021,5329.17,4102.64,4.9
+P0047,Shampoo 11,Beauty,S014,4308.59,2757.47,4.3
+P0048,Sunscreen 12,Beauty,S011,7739.94,5117.22,4.0
+P0049,Yoga Mat,Sports,S013,6012.86,4627.87,4.1
+P0050,Cricket Bat,Sports,S011,4174.21,2580.28,3.2
+P0051,Football,Sports,S017,6986.05,5398.33,3.0
+P0052,Resistance Bands,Sports,S015,7842.9,5188.68,3.4
+P0053,Skipping Rope,Sports,S025,3350.75,2293.9,3.9
+P0054,Dumbbells,Sports,S009,605.76,423.0,4.9
+P0055,Cycling Helmet,Sports,S023,4026.33,2741.42,3.1
+P0056,Tennis Racket,Sports,S008,5724.7,4245.67,3.6
+P0057,Yoga Mat 9,Sports,S014,270.02,155.31,5.0
+P0058,Cricket Bat 10,Sports,S015,8228.43,6629.7,4.3
+P0059,Football 11,Sports,S023,1511.64,950.52,4.4
+P0060,Resistance Bands 12,Sports,S016,3826.09,3116.99,3.5
+P0061,Python Programming,Books,S013,5027.7,3023.98,4.2
+P0062,Data Science Handbook,Books,S005,6753.69,5290.08,3.6
+P0063,Business Analytics,Books,S014,7140.55,4582.56,4.6
+P0064,Mystery Novel,Books,S001,2513.48,1574.36,3.6
+P0065,AI Fundamentals,Books,S022,5343.4,3645.28,3.3
+P0066,SQL for Beginners,Books,S012,4915.44,3144.7,4.5
+P0067,Personal Finance,Books,S011,3487.31,2736.81,5.0
+P0068,World History,Books,S013,2262.43,1387.01,4.6
+P0069,Python Programming 9,Books,S024,535.28,362.76,4.8
+P0070,Data Science Handbook 10,Books,S022,3522.9,2691.31,4.3
+P0071,Business Analytics 11,Books,S002,1495.13,873.29,4.9
+P0072,Mystery Novel 12,Books,S004,3087.15,2426.6,3.9
+P0073,Green Tea,Grocery,S015,4803.67,2661.92,3.3
+P0074,Coffee Beans,Grocery,S005,7856.76,4479.95,4.6
+P0075,Almonds,Grocery,S020,2494.45,1838.49,4.3
+P0076,Oats,Grocery,S022,7687.12,6011.5,3.8
+P0077,Olive Oil,Grocery,S023,2951.45,2330.49,4.0
+P0078,Protein Bars,Grocery,S020,4936.99,2806.55,4.3
+P0079,Brown Rice,Grocery,S008,8299.22,6237.92,3.9
+P0080,Honey,Grocery,S021,1020.22,755.01,3.2
+P0081,Green Tea 9,Grocery,S010,1621.33,1287.21,3.1
+P0082,Coffee Beans 10,Grocery,S010,7194.87,4653.53,3.9
+P0083,Almonds 11,Grocery,S014,2310.15,1623.57,4.6
+P0084,Oats 12,Grocery,S003,1653.36,1181.43,3.8

@@ -1,0 +1,16 @@
+supplier_id,supplier_name,city,state,average_delivery_days,contact_email
+SUP001,Supplier 01 Ltd,Kochi,Kerala,7,supplier01@example.com
+SUP002,Supplier 02 Ltd,Mumbai,Maharashtra,11,supplier02@example.com
+SUP003,Supplier 03 Ltd,Kochi,Kerala,6,supplier03@example.com
+SUP004,Supplier 04 Ltd,Delhi,Delhi,10,supplier04@example.com
+SUP005,Supplier 05 Ltd,Visakhapatnam,Andhra Pradesh,8,supplier05@example.com
+SUP006,Supplier 06 Ltd,Hyderabad,Telangana,3,supplier06@example.com
+SUP007,Supplier 07 Ltd,Kochi,Kerala,5,supplier07@example.com
+SUP008,Supplier 08 Ltd,Mumbai,Maharashtra,9,supplier08@example.com
+SUP009,Supplier 09 Ltd,Chennai,Tamil Nadu,8,supplier09@example.com
+SUP010,Supplier 10 Ltd,Pune,Maharashtra,9,supplier10@example.com
+SUP011,Supplier 11 Ltd,Mumbai,Maharashtra,8,supplier11@example.com
+SUP012,Supplier 12 Ltd,Hyderabad,Telangana,7,supplier12@example.com
+SUP013,Supplier 13 Ltd,Mumbai,Maharashtra,7,supplier13@example.com
+SUP014,Supplier 14 Ltd,Vijayawada,Andhra Pradesh,7,supplier14@example.com
+SUP015,Supplier 15 Ltd,Bengaluru,Karnataka,12,supplier15@example.com

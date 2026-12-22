@@ -1,0 +1,251 @@
+customer_id,customer_name,city,state,customer_segment,signup_date
+C0001,Customer 001,Kochi,Kerala,New,2024-12-02
+C0002,Customer 002,Pune,Maharashtra,New,2023-08-23
+C0003,Customer 003,Kurnool,Andhra Pradesh,Regular,2024-02-15
+C0004,Customer 004,Vijayawada,Andhra Pradesh,New,2023-08-05
+C0005,Customer 005,Visakhapatnam,Andhra Pradesh,Premium,2023-11-19
+C0006,Customer 006,Chennai,Tamil Nadu,Premium,2024-05-26
+C0007,Customer 007,Mumbai,Maharashtra,Premium,2024-04-14
+C0008,Customer 008,Bengaluru,Karnataka,Regular,2023-05-23
+C0009,Customer 009,Chennai,Tamil Nadu,Premium,2024-07-28
+C0010,Customer 010,Kochi,Kerala,Regular,2025-02-03
+C0011,Customer 011,Visakhapatnam,Andhra Pradesh,Regular,2025-07-08
+C0012,Customer 012,Visakhapatnam,Andhra Pradesh,Regular,2024-01-06
+C0013,Customer 013,Chennai,Tamil Nadu,New,2024-06-05
+C0014,Customer 014,Delhi,Delhi,New,2025-02-12
+C0015,Customer 015,Kurnool,Andhra Pradesh,New,2023-06-06
+C0016,Customer 016,Bengaluru,Karnataka,Premium,2024-03-08
+C0017,Customer 017,Visakhapatnam,Andhra Pradesh,New,2024-01-30
+C0018,Customer 018,Mumbai,Maharashtra,Premium,2024-04-24
+C0019,Customer 019,Kochi,Kerala,Regular,2025-09-21
+C0020,Customer 020,Kochi,Kerala,New,2024-11-27
+C0021,Customer 021,Hyderabad,Telangana,Premium,2025-06-25
+C0022,Customer 022,Kochi,Kerala,Regular,2025-02-26
+C0023,Customer 023,Pune,Maharashtra,New,2023-10-28
+C0024,Customer 024,Mumbai,Maharashtra,New,2024-04-09
+C0025,Customer 025,Kurnool,Andhra Pradesh,Premium,2025-06-15
+C0026,Customer 026,Vijayawada,Andhra Pradesh,Premium,2025-02-19
+C0027,Customer 027,Bengaluru,Karnataka,Premium,2025-07-23
+C0028,Customer 028,Hyderabad,Telangana,Premium,2023-11-02
+C0029,Customer 029,Kochi,Kerala,Premium,2023-07-23
+C0030,Customer 030,Bengaluru,Karnataka,Regular,2025-02-19
+C0031,Customer 031,Bengaluru,Karnataka,Premium,2025-09-03
+C0032,Customer 032,Kochi,Kerala,New,2024-09-05
+C0033,Customer 033,Pune,Maharashtra,Regular,2023-01-20
+C0034,Customer 034,Hyderabad,Telangana,Regular,2025-06-18
+C0035,Customer 035,Vijayawada,Andhra Pradesh,New,2023-03-01
+C0036,Customer 036,Chennai,Tamil Nadu,Premium,2025-08-27
+C0037,Customer 037,Hyderabad,Telangana,New,2025-01-19
+C0038,Customer 038,Delhi,Delhi,New,2025-02-17
+C0039,Customer 039,Kochi,Kerala,New,2023-05-12
+C0040,Customer 040,Delhi,Delhi,Premium,2023-06-19
+C0041,Customer 041,Vijayawada,Andhra Pradesh,Premium,2025-06-12
+C0042,Customer 042,Visakhapatnam,Andhra Pradesh,Regular,2025-09-14
+C0043,Customer 043,Chennai,Tamil Nadu,Premium,2025-02-12
+C0044,Customer 044,Chennai,Tamil Nadu,Premium,2023-11-16
+C0045,Customer 045,Mumbai,Maharashtra,Premium,2024-10-27
+C0046,Customer 046,Pune,Maharashtra,Regular,2025-07-10
+C0047,Customer 047,Kochi,Kerala,Regular,2023-05-04
+C0048,Customer 048,Chennai,Tamil Nadu,New,2023-03-07
+C0049,Customer 049,Pune,Maharashtra,New,2024-08-25
+C0050,Customer 050,Kochi,Kerala,New,2024-08-25
+C0051,Customer 051,Chennai,Tamil Nadu,New,2023-03-14
+C0052,Customer 052,Kurnool,Andhra Pradesh,New,2023-03-11
+C0053,Customer 053,Kurnool,Andhra Pradesh,Regular,2023-03-14
+C0054,Customer 054,Kochi,Kerala,New,2023-10-13
+C0055,Customer 055,Delhi,Delhi,New,2024-07-06
+C0056,Customer 056,Bengaluru,Karnataka,Premium,2025-08-15
+C0057,Customer 057,Visakhapatnam,Andhra Pradesh,Premium,2024-04-29
+C0058,Customer 058,Chennai,Tamil Nadu,Regular,2025-04-06
+C0059,Customer 059,Mumbai,Maharashtra,New,2023-04-07
+C0060,Customer 060,Hyderabad,Telangana,Premium,2024-03-17
+C0061,Customer 061,Pune,Maharashtra,Regular,2024-02-25
+C0062,Customer 062,Delhi,Delhi,Premium,2023-02-25
+C0063,Customer 063,Hyderabad,Telangana,New,2024-02-17
+C0064,Customer 064,Pune,Maharashtra,New,2023-09-12
+C0065,Customer 065,Chennai,Tamil Nadu,New,2024-07-03
+C0066,Customer 066,Delhi,Delhi,New,2024-03-08
+C0067,Customer 067,Bengaluru,Karnataka,Regular,2024-04-18
+C0068,Customer 068,Chennai,Tamil Nadu,New,2024-03-29
+C0069,Customer 069,Kochi,Kerala,New,2023-02-21
+C0070,Customer 070,Kochi,Kerala,New,2025-09-19
+C0071,Customer 071,Hyderabad,Telangana,New,2023-06-20
+C0072,Customer 072,Mumbai,Maharashtra,Regular,2024-05-07
+C0073,Customer 073,Chennai,Tamil Nadu,Regular,2025-07-13
+C0074,Customer 074,Kurnool,Andhra Pradesh,New,2024-01-24
+C0075,Customer 075,Kurnool,Andhra Pradesh,Regular,2023-09-29
+C0076,Customer 076,Delhi,Delhi,Regular,2024-03-09
+C0077,Customer 077,Kochi,Kerala,Premium,2025-01-05
+C0078,Customer 078,Delhi,Delhi,New,2023-07-14
+C0079,Customer 079,Vijayawada,Andhra Pradesh,New,2025-09-18
+C0080,Customer 080,Kurnool,Andhra Pradesh,Premium,2025-01-23
+C0081,Customer 081,Kochi,Kerala,New,2025-02-04
+C0082,Customer 082,Pune,Maharashtra,New,2023-02-21
+C0083,Customer 083,Visakhapatnam,Andhra Pradesh,Regular,2024-05-29
+C0084,Customer 084,Kochi,Kerala,New,2023-02-28
+C0085,Customer 085,Kochi,Kerala,New,2025-05-21
+C0086,Customer 086,Bengaluru,Karnataka,New,2024-09-01
+C0087,Customer 087,Hyderabad,Telangana,Premium,2025-06-01
+C0088,Customer 088,Chennai,Tamil Nadu,Regular,2023-05-03
+C0089,Customer 089,Visakhapatnam,Andhra Pradesh,New,2024-08-15
+C0090,Customer 090,Visakhapatnam,Andhra Pradesh,New,2024-09-26
+C0091,Customer 091,Hyderabad,Telangana,Regular,2024-11-04
+C0092,Customer 092,Visakhapatnam,Andhra Pradesh,Premium,2024-06-19
+C0093,Customer 093,Pune,Maharashtra,Regular,2023-07-29
+C0094,Customer 094,Pune,Maharashtra,New,2023-09-29
+C0095,Customer 095,Mumbai,Maharashtra,New,2024-11-18
+C0096,Customer 096,Vijayawada,Andhra Pradesh,Regular,2023-11-20
+C0097,Customer 097,Hyderabad,Telangana,New,2024-04-14
+C0098,Customer 098,Visakhapatnam,Andhra Pradesh,Premium,2023-04-13
+C0099,Customer 099,Hyderabad,Telangana,Premium,2023-08-07
+C0100,Customer 100,Kochi,Kerala,Regular,2023-05-16
+C0101,Customer 101,Pune,Maharashtra,New,2025-06-19
+C0102,Customer 102,Chennai,Tamil Nadu,Regular,2023-10-19
+C0103,Customer 103,Bengaluru,Karnataka,Regular,2025-05-03
+C0104,Customer 104,Kochi,Kerala,Premium,2023-11-06
+C0105,Customer 105,Visakhapatnam,Andhra Pradesh,Premium,2024-06-25
+C0106,Customer 106,Kurnool,Andhra Pradesh,Premium,2025-04-16
+C0107,Customer 107,Kochi,Kerala,Regular,2025-08-12
+C0108,Customer 108,Hyderabad,Telangana,New,2023-09-28
+C0109,Customer 109,Hyderabad,Telangana,New,2025-01-30
+C0110,Customer 110,Kochi,Kerala,New,2023-10-06
+C0111,Customer 111,Vijayawada,Andhra Pradesh,Premium,2023-08-04
+C0112,Customer 112,Pune,Maharashtra,New,2024-12-04
+C0113,Customer 113,Vijayawada,Andhra Pradesh,Premium,2024-05-15
+C0114,Customer 114,Vijayawada,Andhra Pradesh,New,2023-04-05
+C0115,Customer 115,Mumbai,Maharashtra,Regular,2023-02-15
+C0116,Customer 116,Kurnool,Andhra Pradesh,Regular,2025-02-28
+C0117,Customer 117,Bengaluru,Karnataka,Premium,2023-09-26
+C0118,Customer 118,Bengaluru,Karnataka,Premium,2024-03-28
+C0119,Customer 119,Kochi,Kerala,Premium,2024-03-13
+C0120,Customer 120,Kochi,Kerala,New,2023-04-25
+C0121,Customer 121,Hyderabad,Telangana,Premium,2025-07-14
+C0122,Customer 122,Bengaluru,Karnataka,Premium,2023-02-06
+C0123,Customer 123,Pune,Maharashtra,Premium,2024-07-19
+C0124,Customer 124,Bengaluru,Karnataka,Regular,2023-05-11
+C0125,Customer 125,Kurnool,Andhra Pradesh,Regular,2024-01-09
+C0126,Customer 126,Kurnool,Andhra Pradesh,Regular,2023-08-04
+C0127,Customer 127,Chennai,Tamil Nadu,Premium,2023-04-16
+C0128,Customer 128,Pune,Maharashtra,Premium,2025-06-24
+C0129,Customer 129,Mumbai,Maharashtra,Premium,2025-02-06
+C0130,Customer 130,Bengaluru,Karnataka,New,2025-06-04
+C0131,Customer 131,Bengaluru,Karnataka,New,2025-06-21
+C0132,Customer 132,Mumbai,Maharashtra,New,2023-07-03
+C0133,Customer 133,Pune,Maharashtra,Regular,2025-04-01
+C0134,Customer 134,Chennai,Tamil Nadu,Regular,2023-06-13
+C0135,Customer 135,Hyderabad,Telangana,Regular,2025-06-12
+C0136,Customer 136,Kurnool,Andhra Pradesh,Regular,2023-08-16
+C0137,Customer 137,Chennai,Tamil Nadu,Regular,2023-12-25
+C0138,Customer 138,Vijayawada,Andhra Pradesh,New,2023-08-17
+C0139,Customer 139,Kurnool,Andhra Pradesh,Premium,2023-07-17
+C0140,Customer 140,Mumbai,Maharashtra,Regular,2023-10-13
+C0141,Customer 141,Hyderabad,Telangana,Regular,2023-12-26
+C0142,Customer 142,Kochi,Kerala,Regular,2024-11-26
+C0143,Customer 143,Kochi,Kerala,Regular,2025-08-19
+C0144,Customer 144,Kurnool,Andhra Pradesh,New,2025-06-17
+C0145,Customer 145,Vijayawada,Andhra Pradesh,New,2024-08-17
+C0146,Customer 146,Vijayawada,Andhra Pradesh,New,2023-04-22
+C0147,Customer 147,Visakhapatnam,Andhra Pradesh,Regular,2023-12-20
+C0148,Customer 148,Pune,Maharashtra,Regular,2024-09-12
+C0149,Customer 149,Kochi,Kerala,New,2024-01-30
+C0150,Customer 150,Visakhapatnam,Andhra Pradesh,New,2023-09-18
+C0151,Customer 151,Kurnool,Andhra Pradesh,Premium,2024-03-22
+C0152,Customer 152,Kurnool,Andhra Pradesh,Premium,2025-08-05
+C0153,Customer 153,Kochi,Kerala,Premium,2025-01-06
+C0154,Customer 154,Chennai,Tamil Nadu,Regular,2024-03-17
+C0155,Customer 155,Hyderabad,Telangana,Premium,2025-07-31
+C0156,Customer 156,Pune,Maharashtra,Premium,2023-11-18
+C0157,Customer 157,Hyderabad,Telangana,Premium,2025-07-10
+C0158,Customer 158,Vijayawada,Andhra Pradesh,Premium,2023-11-13
+C0159,Customer 159,Mumbai,Maharashtra,Regular,2024-02-17
+C0160,Customer 160,Vijayawada,Andhra Pradesh,Premium,2023-05-11
+C0161,Customer 161,Chennai,Tamil Nadu,Regular,2024-11-11
+C0162,Customer 162,Mumbai,Maharashtra,Premium,2025-02-05
+C0163,Customer 163,Bengaluru,Karnataka,Premium,2024-08-05
+C0164,Customer 164,Vijayawada,Andhra Pradesh,Regular,2024-07-15
+C0165,Customer 165,Kurnool,Andhra Pradesh,Regular,2023-10-21
+C0166,Customer 166,Chennai,Tamil Nadu,Regular,2025-03-15
+C0167,Customer 167,Visakhapatnam,Andhra Pradesh,Premium,2024-11-01
+C0168,Customer 168,Pune,Maharashtra,Regular,2024-03-28
+C0169,Customer 169,Delhi,Delhi,Premium,2023-08-07
+C0170,Customer 170,Kochi,Kerala,Regular,2025-03-23
+C0171,Customer 171,Bengaluru,Karnataka,Premium,2023-03-28
+C0172,Customer 172,Vijayawada,Andhra Pradesh,Premium,2024-11-10
+C0173,Customer 173,Visakhapatnam,Andhra Pradesh,Regular,2023-04-06
+C0174,Customer 174,Chennai,Tamil Nadu,Premium,2023-11-14
+C0175,Customer 175,Chennai,Tamil Nadu,New,2023-05-31
+C0176,Customer 176,Kurnool,Andhra Pradesh,New,2023-09-08
+C0177,Customer 177,Delhi,Delhi,Premium,2025-05-20
+C0178,Customer 178,Hyderabad,Telangana,Regular,2024-02-29
+C0179,Customer 179,Visakhapatnam,Andhra Pradesh,New,2025-01-05
+C0180,Customer 180,Mumbai,Maharashtra,Regular,2024-02-14
+C0181,Customer 181,Chennai,Tamil Nadu,New,2024-11-02
+C0182,Customer 182,Kurnool,Andhra Pradesh,New,2025-03-08
+C0183,Customer 183,Mumbai,Maharashtra,New,2023-06-30
+C0184,Customer 184,Kochi,Kerala,Regular,2023-02-21
+C0185,Customer 185,Kochi,Kerala,New,2025-07-28
+C0186,Customer 186,Hyderabad,Telangana,Regular,2023-05-17
+C0187,Customer 187,Delhi,Delhi,Premium,2024-06-27
+C0188,Customer 188,Kochi,Kerala,Premium,2023-11-21
+C0189,Customer 189,Delhi,Delhi,Premium,2025-04-14
+C0190,Customer 190,Kochi,Kerala,Regular,2025-04-30
+C0191,Customer 191,Kochi,Kerala,Regular,2025-07-07
+C0192,Customer 192,Bengaluru,Karnataka,Premium,2025-06-01
+C0193,Customer 193,Delhi,Delhi,Regular,2023-09-23
+C0194,Customer 194,Chennai,Tamil Nadu,Premium,2023-10-11
+C0195,Customer 195,Kochi,Kerala,Regular,2024-10-03
+C0196,Customer 196,Chennai,Tamil Nadu,Regular,2024-03-26
+C0197,Customer 197,Hyderabad,Telangana,Premium,2023-10-20
+C0198,Customer 198,Chennai,Tamil Nadu,Regular,2023-12-10
+C0199,Customer 199,Pune,Maharashtra,Premium,2023-03-24
+C0200,Customer 200,Bengaluru,Karnataka,New,2023-08-25
+C0201,Customer 201,Mumbai,Maharashtra,Premium,2023-06-06
+C0202,Customer 202,Chennai,Tamil Nadu,New,2024-02-29
+C0203,Customer 203,Mumbai,Maharashtra,Regular,2024-07-09
+C0204,Customer 204,Delhi,Delhi,Regular,2023-03-05
+C0205,Customer 205,Chennai,Tamil Nadu,Regular,2024-02-03
+C0206,Customer 206,Visakhapatnam,Andhra Pradesh,Premium,2023-01-21
+C0207,Customer 207,Visakhapatnam,Andhra Pradesh,Regular,2024-05-03
+C0208,Customer 208,Kurnool,Andhra Pradesh,Regular,2023-11-02
+C0209,Customer 209,Mumbai,Maharashtra,Regular,2024-07-05
+C0210,Customer 210,Kochi,Kerala,Premium,2025-07-08
+C0211,Customer 211,Chennai,Tamil Nadu,Regular,2023-08-13
+C0212,Customer 212,Vijayawada,Andhra Pradesh,Regular,2024-05-12
+C0213,Customer 213,Kurnool,Andhra Pradesh,Regular,2023-12-11
+C0214,Customer 214,Mumbai,Maharashtra,Premium,2023-06-19
+C0215,Customer 215,Delhi,Delhi,New,2024-09-29
+C0216,Customer 216,Kochi,Kerala,New,2025-07-17
+C0217,Customer 217,Mumbai,Maharashtra,Premium,2024-07-31
+C0218,Customer 218,Kurnool,Andhra Pradesh,New,2024-10-20
+C0219,Customer 219,Mumbai,Maharashtra,New,2025-06-06
+C0220,Customer 220,Delhi,Delhi,New,2023-02-21
+C0221,Customer 221,Vijayawada,Andhra Pradesh,Regular,2023-12-02
+C0222,Customer 222,Chennai,Tamil Nadu,Regular,2023-12-01
+C0223,Customer 223,Pune,Maharashtra,Regular,2023-10-12
+C0224,Customer 224,Mumbai,Maharashtra,Regular,2025-05-04
+C0225,Customer 225,Hyderabad,Telangana,Regular,2023-01-20
+C0226,Customer 226,Kochi,Kerala,New,2025-09-01
+C0227,Customer 227,Pune,Maharashtra,New,2024-10-27
+C0228,Customer 228,Hyderabad,Telangana,Premium,2023-02-11
+C0229,Customer 229,Kurnool,Andhra Pradesh,New,2023-07-24
+C0230,Customer 230,Kurnool,Andhra Pradesh,Premium,2023-06-06
+C0231,Customer 231,Chennai,Tamil Nadu,New,2024-04-29
+C0232,Customer 232,Hyderabad,Telangana,Premium,2025-08-28
+C0233,Customer 233,Chennai,Tamil Nadu,Regular,2024-12-17
+C0234,Customer 234,Vijayawada,Andhra Pradesh,Regular,2023-06-21
+C0235,Customer 235,Visakhapatnam,Andhra Pradesh,Premium,2025-09-13
+C0236,Customer 236,Hyderabad,Telangana,New,2025-09-14
+C0237,Customer 237,Vijayawada,Andhra Pradesh,New,2024-08-15
+C0238,Customer 238,Kurnool,Andhra Pradesh,Regular,2024-08-12
+C0239,Customer 239,Mumbai,Maharashtra,Regular,2025-08-22
+C0240,Customer 240,Chennai,Tamil Nadu,New,2024-08-29
+C0241,Customer 241,Chennai,Tamil Nadu,New,2024-12-14
+C0242,Customer 242,Vijayawada,Andhra Pradesh,Premium,2024-09-06
+C0243,Customer 243,Hyderabad,Telangana,Premium,2025-03-12
+C0244,Customer 244,Kurnool,Andhra Pradesh,Regular,2024-06-29
+C0245,Customer 245,Mumbai,Maharashtra,Premium,2024-01-15
+C0246,Customer 246,Hyderabad,Telangana,Premium,2024-10-25
+C0247,Customer 247,Pune,Maharashtra,New,2025-05-19
+C0248,Customer 248,Mumbai,Maharashtra,Regular,2023-04-19
+C0249,Customer 249,Mumbai,Maharashtra,Regular,2024-10-12
+C0250,Customer 250,Delhi,Delhi,Premium,2023-06-06

@@ -1,0 +1,389 @@
+review_id,order_id,customer_id,review_score,review_comment
+R00001,O00003,C0154,4,Good product and quick delivery.
+R00002,O00004,C0196,4,Excellent quality.
+R00003,O00007,C0108,2,Excellent quality.
+R00004,O00008,C0021,4,Excellent quality.
+R00005,O00009,C0174,3,Value for money.
+R00006,O00010,C0196,5,Delivery was delayed but product is fine.
+R00007,O00012,C0148,2,Value for money.
+R00008,O00013,C0112,3,Good product and quick delivery.
+R00009,O00014,C0131,4,Value for money.
+R00010,O00015,C0045,5,Excellent quality.
+R00011,O00017,C0204,4,Good product and quick delivery.
+R00012,O00018,C0166,5,Delivery was delayed but product is fine.
+R00013,O00020,C0135,4,Good product and quick delivery.
+R00014,O00024,C0131,4,Good product and quick delivery.
+R00015,O00026,C0153,3,Satisfied with the purchase.
+R00016,O00028,C0119,2,Excellent quality.
+R00017,O00032,C0036,3,Delivery was delayed but product is fine.
+R00018,O00033,C0241,3,Satisfied with the purchase.
+R00019,O00034,C0164,3,Excellent quality.
+R00020,O00035,C0037,2,Satisfied with the purchase.
+R00021,O00038,C0208,5,Packaging could be better.
+R00022,O00041,C0187,4,Packaging could be better.
+R00023,O00042,C0115,5,Packaging could be better.
+R00024,O00043,C0164,4,Packaging could be better.
+R00025,O00044,C0099,4,Satisfied with the purchase.
+R00026,O00045,C0081,5,Delivery was delayed but product is fine.
+R00027,O00046,C0031,5,Good product and quick delivery.
+R00028,O00049,C0061,5,Delivery was delayed but product is fine.
+R00029,O00051,C0116,2,Good product and quick delivery.
+R00030,O00054,C0152,3,Delivery was delayed but product is fine.
+R00031,O00055,C0107,2,Excellent quality.
+R00032,O00057,C0034,5,Value for money.
+R00033,O00058,C0037,5,Satisfied with the purchase.
+R00034,O00062,C0187,2,Satisfied with the purchase.
+R00035,O00063,C0130,4,Delivery was delayed but product is fine.
+R00036,O00064,C0241,3,Excellent quality.
+R00037,O00065,C0086,5,Delivery was delayed but product is fine.
+R00038,O00066,C0190,2,Delivery was delayed but product is fine.
+R00039,O00068,C0162,5,Value for money.
+R00040,O00069,C0106,4,Value for money.
+R00041,O00070,C0118,4,Value for money.
+R00042,O00073,C0192,2,Excellent quality.
+R00043,O00074,C0232,3,Good product and quick delivery.
+R00044,O00076,C0194,2,Value for money.
+R00045,O00081,C0132,3,Good product and quick delivery.
+R00046,O00083,C0178,4,Excellent quality.
+R00047,O00087,C0114,5,Excellent quality.
+R00048,O00088,C0207,2,Good product and quick delivery.
+R00049,O00090,C0233,3,Excellent quality.
+R00050,O00091,C0058,4,Value for money.
+R00051,O00093,C0158,2,Value for money.
+R00052,O00095,C0060,2,Delivery was delayed but product is fine.
+R00053,O00099,C0136,3,Good product and quick delivery.
+R00054,O00102,C0179,4,Delivery was delayed but product is fine.
+R00055,O00103,C0226,5,Packaging could be better.
+R00056,O00105,C0165,2,Excellent quality.
+R00057,O00106,C0013,4,Good product and quick delivery.
+R00058,O00108,C0138,4,Packaging could be better.
+R00059,O00109,C0204,5,Satisfied with the purchase.
+R00060,O00111,C0166,5,Packaging could be better.
+R00061,O00112,C0012,5,Good product and quick delivery.
+R00062,O00113,C0077,5,Value for money.
+R00063,O00117,C0027,4,Satisfied with the purchase.
+R00064,O00118,C0004,5,Value for money.
+R00065,O00119,C0036,3,Excellent quality.
+R00066,O00121,C0086,3,Satisfied with the purchase.
+R00067,O00125,C0036,5,Delivery was delayed but product is fine.
+R00068,O00126,C0130,2,Good product and quick delivery.
+R00069,O00132,C0208,4,Delivery was delayed but product is fine.
+R00070,O00135,C0208,5,Delivery was delayed but product is fine.
+R00071,O00138,C0062,3,Satisfied with the purchase.
+R00072,O00139,C0163,5,Delivery was delayed but product is fine.
+R00073,O00148,C0222,4,Excellent quality.
+R00074,O00151,C0204,5,Packaging could be better.
+R00075,O00152,C0229,3,Satisfied with the purchase.
+R00076,O00154,C0065,2,Excellent quality.
+R00077,O00155,C0025,5,Good product and quick delivery.
+R00078,O00156,C0003,3,Satisfied with the purchase.
+R00079,O00157,C0023,2,Delivery was delayed but product is fine.
+R00080,O00160,C0090,4,Excellent quality.
+R00081,O00164,C0100,3,Good product and quick delivery.
+R00082,O00168,C0217,2,Packaging could be better.
+R00083,O00171,C0198,2,Satisfied with the purchase.
+R00084,O00172,C0220,2,Good product and quick delivery.
+R00085,O00173,C0220,5,Excellent quality.
+R00086,O00175,C0245,4,Excellent quality.
+R00087,O00176,C0160,2,Packaging could be better.
+R00088,O00182,C0082,2,Value for money.
+R00089,O00183,C0116,5,Packaging could be better.
+R00090,O00185,C0102,5,Good product and quick delivery.
+R00091,O00190,C0211,3,Excellent quality.
+R00092,O00191,C0076,2,Satisfied with the purchase.
+R00093,O00192,C0201,2,Packaging could be better.
+R00094,O00193,C0015,2,Value for money.
+R00095,O00195,C0008,2,Good product and quick delivery.
+R00096,O00196,C0015,3,Value for money.
+R00097,O00202,C0027,2,Excellent quality.
+R00098,O00203,C0172,2,Excellent quality.
+R00099,O00205,C0148,4,Good product and quick delivery.
+R00100,O00209,C0040,4,Good product and quick delivery.
+R00101,O00211,C0095,2,Good product and quick delivery.
+R00102,O00213,C0147,3,Good product and quick delivery.
+R00103,O00214,C0244,5,Value for money.
+R00104,O00215,C0211,4,Delivery was delayed but product is fine.
+R00105,O00218,C0122,5,Packaging could be better.
+R00106,O00219,C0230,5,Packaging could be better.
+R00107,O00221,C0105,2,Value for money.
+R00108,O00224,C0246,3,Delivery was delayed but product is fine.
+R00109,O00226,C0006,4,Excellent quality.
+R00110,O00228,C0102,4,Packaging could be better.
+R00111,O00232,C0088,4,Excellent quality.
+R00112,O00233,C0207,4,Satisfied with the purchase.
+R00113,O00237,C0229,2,Good product and quick delivery.
+R00114,O00238,C0116,5,Satisfied with the purchase.
+R00115,O00240,C0229,4,Packaging could be better.
+R00116,O00241,C0034,4,Satisfied with the purchase.
+R00117,O00243,C0058,2,Satisfied with the purchase.
+R00118,O00245,C0006,2,Excellent quality.
+R00119,O00246,C0134,2,Good product and quick delivery.
+R00120,O00247,C0128,5,Value for money.
+R00121,O00250,C0165,4,Satisfied with the purchase.
+R00122,O00251,C0190,5,Delivery was delayed but product is fine.
+R00123,O00253,C0123,5,Delivery was delayed but product is fine.
+R00124,O00254,C0174,2,Packaging could be better.
+R00125,O00255,C0168,3,Satisfied with the purchase.
+R00126,O00257,C0223,3,Good product and quick delivery.
+R00127,O00260,C0228,4,Excellent quality.
+R00128,O00261,C0116,4,Excellent quality.
+R00129,O00263,C0239,5,Satisfied with the purchase.
+R00130,O00266,C0156,4,Excellent quality.
+R00131,O00269,C0144,2,Value for money.
+R00132,O00273,C0250,5,Value for money.
+R00133,O00274,C0234,2,Value for money.
+R00134,O00275,C0247,4,Value for money.
+R00135,O00283,C0186,2,Good product and quick delivery.
+R00136,O00285,C0109,3,Packaging could be better.
+R00137,O00286,C0143,2,Satisfied with the purchase.
+R00138,O00287,C0173,2,Packaging could be better.
+R00139,O00288,C0202,2,Satisfied with the purchase.
+R00140,O00289,C0041,3,Good product and quick delivery.
+R00141,O00291,C0218,2,Delivery was delayed but product is fine.
+R00142,O00292,C0119,3,Good product and quick delivery.
+R00143,O00296,C0125,2,Excellent quality.
+R00144,O00299,C0139,2,Satisfied with the purchase.
+R00145,O00300,C0094,3,Delivery was delayed but product is fine.
+R00146,O00301,C0243,4,Packaging could be better.
+R00147,O00302,C0060,4,Excellent quality.
+R00148,O00304,C0214,3,Satisfied with the purchase.
+R00149,O00306,C0107,3,Value for money.
+R00150,O00308,C0154,5,Delivery was delayed but product is fine.
+R00151,O00310,C0186,5,Value for money.
+R00152,O00311,C0156,3,Delivery was delayed but product is fine.
+R00153,O00315,C0105,5,Excellent quality.
+R00154,O00317,C0109,5,Packaging could be better.
+R00155,O00318,C0079,4,Delivery was delayed but product is fine.
+R00156,O00321,C0103,4,Value for money.
+R00157,O00323,C0250,2,Good product and quick delivery.
+R00158,O00324,C0141,4,Value for money.
+R00159,O00328,C0018,4,Value for money.
+R00160,O00331,C0224,2,Excellent quality.
+R00161,O00332,C0245,4,Satisfied with the purchase.
+R00162,O00337,C0048,4,Packaging could be better.
+R00163,O00342,C0067,3,Packaging could be better.
+R00164,O00345,C0155,3,Excellent quality.
+R00165,O00347,C0122,3,Excellent quality.
+R00166,O00349,C0084,5,Delivery was delayed but product is fine.
+R00167,O00350,C0164,3,Packaging could be better.
+R00168,O00352,C0126,3,Value for money.
+R00169,O00353,C0184,4,Satisfied with the purchase.
+R00170,O00354,C0049,4,Good product and quick delivery.
+R00171,O00356,C0069,3,Packaging could be better.
+R00172,O00358,C0019,5,Value for money.
+R00173,O00359,C0189,4,Packaging could be better.
+R00174,O00360,C0041,2,Excellent quality.
+R00175,O00362,C0149,4,Excellent quality.
+R00176,O00363,C0016,4,Satisfied with the purchase.
+R00177,O00364,C0188,5,Value for money.
+R00178,O00365,C0146,4,Packaging could be better.
+R00179,O00367,C0138,2,Good product and quick delivery.
+R00180,O00368,C0214,2,Delivery was delayed but product is fine.
+R00181,O00371,C0204,3,Delivery was delayed but product is fine.
+R00182,O00372,C0099,2,Excellent quality.
+R00183,O00373,C0148,5,Packaging could be better.
+R00184,O00374,C0232,3,Satisfied with the purchase.
+R00185,O00378,C0036,3,Excellent quality.
+R00186,O00381,C0163,3,Value for money.
+R00187,O00382,C0013,4,Good product and quick delivery.
+R00188,O00383,C0122,5,Satisfied with the purchase.
+R00189,O00386,C0044,2,Value for money.
+R00190,O00388,C0085,3,Excellent quality.
+R00191,O00389,C0179,4,Good product and quick delivery.
+R00192,O00391,C0170,5,Delivery was delayed but product is fine.
+R00193,O00398,C0052,2,Value for money.
+R00194,O00399,C0082,3,Good product and quick delivery.
+R00195,O00401,C0092,3,Value for money.
+R00196,O00404,C0098,2,Value for money.
+R00197,O00407,C0232,5,Good product and quick delivery.
+R00198,O00409,C0032,5,Good product and quick delivery.
+R00199,O00411,C0108,5,Satisfied with the purchase.
+R00200,O00412,C0140,2,Value for money.
+R00201,O00413,C0226,2,Excellent quality.
+R00202,O00415,C0042,4,Packaging could be better.
+R00203,O00418,C0124,3,Delivery was delayed but product is fine.
+R00204,O00419,C0145,2,Excellent quality.
+R00205,O00421,C0177,2,Good product and quick delivery.
+R00206,O00423,C0237,5,Excellent quality.
+R00207,O00427,C0070,2,Packaging could be better.
+R00208,O00431,C0134,2,Good product and quick delivery.
+R00209,O00432,C0134,3,Packaging could be better.
+R00210,O00433,C0071,3,Delivery was delayed but product is fine.
+R00211,O00434,C0090,4,Delivery was delayed but product is fine.
+R00212,O00436,C0162,2,Excellent quality.
+R00213,O00440,C0210,5,Value for money.
+R00214,O00441,C0159,3,Value for money.
+R00215,O00442,C0170,5,Good product and quick delivery.
+R00216,O00444,C0163,3,Value for money.
+R00217,O00447,C0001,4,Excellent quality.
+R00218,O00448,C0098,4,Satisfied with the purchase.
+R00219,O00453,C0148,5,Excellent quality.
+R00220,O00454,C0021,2,Excellent quality.
+R00221,O00457,C0187,3,Delivery was delayed but product is fine.
+R00222,O00459,C0190,2,Value for money.
+R00223,O00461,C0014,4,Satisfied with the purchase.
+R00224,O00465,C0101,2,Excellent quality.
+R00225,O00466,C0003,4,Packaging could be better.
+R00226,O00468,C0164,3,Good product and quick delivery.
+R00227,O00473,C0171,2,Delivery was delayed but product is fine.
+R00228,O00475,C0246,5,Excellent quality.
+R00229,O00476,C0049,5,Excellent quality.
+R00230,O00477,C0049,4,Satisfied with the purchase.
+R00231,O00479,C0087,3,Good product and quick delivery.
+R00232,O00480,C0010,3,Good product and quick delivery.
+R00233,O00481,C0045,3,Good product and quick delivery.
+R00234,O00482,C0206,2,Good product and quick delivery.
+R00235,O00486,C0241,2,Excellent quality.
+R00236,O00487,C0212,2,Delivery was delayed but product is fine.
+R00237,O00488,C0093,3,Excellent quality.
+R00238,O00489,C0237,2,Delivery was delayed but product is fine.
+R00239,O00493,C0238,2,Excellent quality.
+R00240,O00494,C0146,4,Value for money.
+R00241,O00496,C0126,3,Delivery was delayed but product is fine.
+R00242,O00497,C0230,5,Satisfied with the purchase.
+R00243,O00499,C0092,5,Delivery was delayed but product is fine.
+R00244,O00503,C0132,2,Packaging could be better.
+R00245,O00504,C0094,4,Value for money.
+R00246,O00507,C0137,2,Good product and quick delivery.
+R00247,O00508,C0043,3,Satisfied with the purchase.
+R00248,O00509,C0089,3,Delivery was delayed but product is fine.
+R00249,O00511,C0114,4,Good product and quick delivery.
+R00250,O00513,C0215,5,Packaging could be better.
+R00251,O00514,C0095,3,Delivery was delayed but product is fine.
+R00252,O00517,C0231,3,Satisfied with the purchase.
+R00253,O00518,C0092,5,Excellent quality.
+R00254,O00521,C0023,3,Value for money.
+R00255,O00523,C0107,4,Delivery was delayed but product is fine.
+R00256,O00524,C0078,4,Satisfied with the purchase.
+R00257,O00526,C0154,4,Value for money.
+R00258,O00527,C0149,4,Delivery was delayed but product is fine.
+R00259,O00531,C0144,3,Good product and quick delivery.
+R00260,O00532,C0123,2,Value for money.
+R00261,O00533,C0033,2,Good product and quick delivery.
+R00262,O00535,C0132,2,Good product and quick delivery.
+R00263,O00537,C0008,2,Good product and quick delivery.
+R00264,O00540,C0098,3,Satisfied with the purchase.
+R00265,O00541,C0196,4,Satisfied with the purchase.
+R00266,O00542,C0154,5,Excellent quality.
+R00267,O00543,C0027,2,Excellent quality.
+R00268,O00544,C0237,5,Excellent quality.
+R00269,O00545,C0128,3,Satisfied with the purchase.
+R00270,O00551,C0125,4,Satisfied with the purchase.
+R00271,O00553,C0090,3,Value for money.
+R00272,O00554,C0061,2,Delivery was delayed but product is fine.
+R00273,O00556,C0097,4,Value for money.
+R00274,O00557,C0158,5,Value for money.
+R00275,O00558,C0160,5,Satisfied with the purchase.
+R00276,O00561,C0211,4,Satisfied with the purchase.
+R00277,O00563,C0069,4,Satisfied with the purchase.
+R00278,O00566,C0022,3,Value for money.
+R00279,O00575,C0197,5,Packaging could be better.
+R00280,O00578,C0203,3,Delivery was delayed but product is fine.
+R00281,O00586,C0061,3,Packaging could be better.
+R00282,O00587,C0250,2,Delivery was delayed but product is fine.
+R00283,O00589,C0208,5,Packaging could be better.
+R00284,O00592,C0126,5,Satisfied with the purchase.
+R00285,O00593,C0030,2,Value for money.
+R00286,O00594,C0223,2,Delivery was delayed but product is fine.
+R00287,O00597,C0028,4,Delivery was delayed but product is fine.
+R00288,O00598,C0169,3,Value for money.
+R00289,O00600,C0103,5,Satisfied with the purchase.
+R00290,O00602,C0052,5,Good product and quick delivery.
+R00291,O00603,C0011,5,Good product and quick delivery.
+R00292,O00604,C0233,2,Good product and quick delivery.
+R00293,O00605,C0132,5,Value for money.
+R00294,O00607,C0081,2,Satisfied with the purchase.
+R00295,O00608,C0137,5,Excellent quality.
+R00296,O00609,C0248,2,Value for money.
+R00297,O00612,C0109,3,Packaging could be better.
+R00298,O00615,C0232,2,Packaging could be better.
+R00299,O00616,C0229,3,Satisfied with the purchase.
+R00300,O00617,C0089,4,Excellent quality.
+R00301,O00620,C0127,3,Value for money.
+R00302,O00621,C0212,2,Delivery was delayed but product is fine.
+R00303,O00622,C0058,2,Excellent quality.
+R00304,O00626,C0188,5,Packaging could be better.
+R00305,O00627,C0074,5,Value for money.
+R00306,O00632,C0160,3,Delivery was delayed but product is fine.
+R00307,O00633,C0139,3,Packaging could be better.
+R00308,O00635,C0161,2,Satisfied with the purchase.
+R00309,O00638,C0093,5,Delivery was delayed but product is fine.
+R00310,O00641,C0031,4,Good product and quick delivery.
+R00311,O00644,C0141,5,Packaging could be better.
+R00312,O00648,C0139,2,Packaging could be better.
+R00313,O00649,C0202,3,Satisfied with the purchase.
+R00314,O00650,C0007,2,Value for money.
+R00315,O00651,C0079,2,Packaging could be better.
+R00316,O00652,C0100,5,Good product and quick delivery.
+R00317,O00657,C0239,2,Packaging could be better.
+R00318,O00658,C0023,4,Excellent quality.
+R00319,O00661,C0021,5,Delivery was delayed but product is fine.
+R00320,O00663,C0114,4,Excellent quality.
+R00321,O00671,C0235,2,Delivery was delayed but product is fine.
+R00322,O00675,C0017,5,Value for money.
+R00323,O00678,C0117,3,Delivery was delayed but product is fine.
+R00324,O00680,C0016,4,Packaging could be better.
+R00325,O00681,C0095,3,Value for money.
+R00326,O00684,C0234,3,Value for money.
+R00327,O00686,C0143,4,Excellent quality.
+R00328,O00688,C0234,3,Packaging could be better.
+R00329,O00689,C0208,5,Excellent quality.
+R00330,O00690,C0063,4,Value for money.
+R00331,O00692,C0193,5,Excellent quality.
+R00332,O00693,C0245,4,Satisfied with the purchase.
+R00333,O00694,C0228,3,Delivery was delayed but product is fine.
+R00334,O00695,C0011,5,Good product and quick delivery.
+R00335,O00697,C0132,3,Excellent quality.
+R00336,O00702,C0179,4,Packaging could be better.
+R00337,O00704,C0085,5,Excellent quality.
+R00338,O00706,C0155,2,Satisfied with the purchase.
+R00339,O00707,C0015,5,Satisfied with the purchase.
+R00340,O00708,C0191,4,Delivery was delayed but product is fine.
+R00341,O00709,C0052,5,Satisfied with the purchase.
+R00342,O00710,C0119,4,Satisfied with the purchase.
+R00343,O00715,C0173,2,Good product and quick delivery.
+R00344,O00716,C0141,5,Value for money.
+R00345,O00718,C0137,4,Satisfied with the purchase.
+R00346,O00721,C0012,5,Good product and quick delivery.
+R00347,O00722,C0060,3,Good product and quick delivery.
+R00348,O00725,C0249,2,Delivery was delayed but product is fine.
+R00349,O00726,C0234,2,Packaging could be better.
+R00350,O00727,C0061,3,Value for money.
+R00351,O00728,C0097,2,Delivery was delayed but product is fine.
+R00352,O00729,C0203,3,Excellent quality.
+R00353,O00732,C0213,3,Value for money.
+R00354,O00733,C0109,4,Satisfied with the purchase.
+R00355,O00735,C0236,5,Packaging could be better.
+R00356,O00736,C0097,3,Good product and quick delivery.
+R00357,O00737,C0004,2,Satisfied with the purchase.
+R00358,O00742,C0216,2,Delivery was delayed but product is fine.
+R00359,O00745,C0102,4,Excellent quality.
+R00360,O00748,C0231,5,Good product and quick delivery.
+R00361,O00749,C0071,2,Excellent quality.
+R00362,O00753,C0228,5,Delivery was delayed but product is fine.
+R00363,O00754,C0106,5,Satisfied with the purchase.
+R00364,O00756,C0050,5,Value for money.
+R00365,O00759,C0172,5,Excellent quality.
+R00366,O00765,C0073,2,Packaging could be better.
+R00367,O00766,C0218,3,Excellent quality.
+R00368,O00767,C0240,3,Good product and quick delivery.
+R00369,O00769,C0141,5,Packaging could be better.
+R00370,O00770,C0230,3,Satisfied with the purchase.
+R00371,O00772,C0031,3,Excellent quality.
+R00372,O00773,C0191,5,Packaging could be better.
+R00373,O00774,C0003,5,Packaging could be better.
+R00374,O00776,C0077,5,Good product and quick delivery.
+R00375,O00777,C0133,3,Good product and quick delivery.
+R00376,O00779,C0053,2,Value for money.
+R00377,O00781,C0134,4,Value for money.
+R00378,O00782,C0246,4,Packaging could be better.
+R00379,O00784,C0019,3,Packaging could be better.
+R00380,O00786,C0105,3,Packaging could be better.
+R00381,O00789,C0026,3,Excellent quality.
+R00382,O00790,C0033,5,Value for money.
+R00383,O00792,C0243,2,Excellent quality.
+R00384,O00794,C0239,2,Excellent quality.
+R00385,O00795,C0109,3,Excellent quality.
+R00386,O00797,C0244,4,Value for money.
+R00387,O00799,C0218,2,Good product and quick delivery.
+R00388,O00800,C0090,3,Satisfied with the purchase.
