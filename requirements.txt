@@ -1,0 +1,6 @@
+chromadb==1.5.9
+joblib
+numpy
+pandas
+scikit-learn
+pypdf==7.4.2
