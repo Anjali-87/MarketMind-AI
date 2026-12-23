@@ -3,33 +3,69 @@ import streamlit as st
 
 def render():
 
-    st.title("My Wishlist")
+    st.title("❤️ My Wishlist")
+    st.write("Your favourite marketplace products.")
 
     if "wishlist" not in st.session_state:
         st.session_state.wishlist = []
 
-    product = st.text_input("Product Name or ID")
+    wishlist = st.session_state.wishlist
 
-    if st.button("Add to Wishlist"):
+    st.subheader(f"Saved Products ({len(wishlist)})")
 
-        if product.strip():
-            st.session_state.wishlist.append(product.strip())
-            st.success("Product added to wishlist.")
+    if wishlist:
 
-    st.subheader("Saved Products")
+        for index, product in enumerate(wishlist):
 
-    if st.session_state.wishlist:
+            col1, col2 = st.columns([1, 3])
 
-        for index, item in enumerate(st.session_state.wishlist):
+            with col1:
 
-            col1, col2 = st.columns([4, 1])
+                image_url = (
+                    product.get("image_url")
+                    or product.get("image")
+                )
 
-            col1.write(item)
+                if not image_url:
+                    image_url = (
+                        "https://images.unsplash.com/"
+                        "photo-1523275335684-37898b6baf30?w=500"
+                    )
 
-            if col2.button("Remove", key=f"remove_{index}"):
+                st.image(image_url, use_container_width=True)
 
-                st.session_state.wishlist.pop(index)
-                st.rerun()
+            with col2:
+
+                st.markdown(
+                    f"### {product.get('product_name', 'Product')}"
+                )
+
+                st.write(
+                    f"Category: {product.get('category', 'General')}"
+                )
+
+                price = product.get(
+                    "price",
+                    product.get("unit_price_inr", 0)
+                )
+
+                st.markdown(f"**Price: ₹{price}**")
+
+                rating = product.get("product_rating")
+
+                if rating is not None:
+                    st.write(f"⭐ Rating: {rating}")
+
+                if st.button(
+                    "Remove from Wishlist",
+                    key=f"remove_wishlist_{index}"
+                ):
+
+                    st.session_state.wishlist.pop(index)
+                    st.rerun()
+
+            st.divider()
 
     else:
-        st.info("Your wishlist is empty.")
+
+        st.info("Your wishlist is empty. Explore products and add your favourites!")

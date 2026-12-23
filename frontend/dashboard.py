@@ -1,102 +1,57 @@
 import streamlit as st
 
-from auth.authentication import show_authentication, logout
-from components.styles import apply_styles
-from components.navigation import render_navigation
+from components.metric_cards import show_metrics
+from utils.api import get_api
 
-from customer.dashboard import render_customer_dashboard
-from admin.dashboard import render_admin_dashboard
-from seller.dashboard import render_seller_dashboard
 
-st.set_page_config(
-    page_title="Shopwise AI",
-    page_icon="🛍️",
-    layout="wide"
-)
+def render_admin_dashboard():
 
-apply_styles()
+    st.title("Admin Dashboard")
 
-if "user" not in st.session_state:
-    st.session_state.user = None
+    st.write("Marketplace Operations Overview")
 
-if not st.session_state.user:
-    show_authentication()
+    # Fetch data from backend
+    products = get_api("/products/")
+    inventory = get_api("/inventory/")
+    low_stock = get_api("/inventory/low-stock")
 
-else:
-    user = st.session_state.user
+    # Count records
+    def count_records(data, possible_keys):
 
-    with st.sidebar:
-        st.markdown("# Shopwise AI")
-        st.caption("AI-Powered Marketplace Assistant")
-        st.divider()
+        if isinstance(data, list):
+            return len(data)
 
-        st.write(f"Welcome, **{user['name']}**")
-        st.caption(f"Role: {user['role'].title()}")
+        if isinstance(data, dict):
 
-        if st.button("Logout", use_container_width=True):
-            logout()
-            st.rerun()
+            for key in possible_keys:
 
-    page = render_navigation(user["role"])
+                if isinstance(data.get(key), list):
+                    return len(data[key])
 
-    if user["role"] == "customer":
-        if page == "Overview":
-            render_customer_dashboard()
-        else:
-            from customer import (
-                product_discovery, product_comparison,
-                wishlist, order_tracking, customer_support
-            )
+        return "—"
 
-            routes = {
-                "Product Discovery": product_discovery,
-                "Product Comparison": product_comparison,
-                "Wishlist": wishlist,
-                "Order Tracking": order_tracking,
-                "Customer Support": customer_support
-            }
+    # Display dashboard metrics
+    show_metrics([
+        (
+            "Total Products",
+            count_records(products, ["products", "items"]),
+            "Catalogue"
+        ),
+        (
+            "Inventory Records",
+            count_records(inventory, ["inventory", "items"]),
+            "Stock"
+        ),
+        (
+            "Low Stock Alerts",
+            count_records(low_stock, ["low_stock_items", "items"]),
+            "Attention"
+        )
+    ])
 
-            routes[page].render()
+    st.subheader("Operations Control Center")
 
-    elif user["role"] == "admin":
-        if page == "Overview":
-            render_admin_dashboard()
-        else:
-            from admin import (
-                product_management, inventory_management,
-                demand_forecasting, replenishment_planning,
-                seller_management, order_monitoring,
-                ai_insights, what_if_analysis, audit_review
-            )
-
-            routes = {
-                "Product Management": product_management,
-                "Inventory Management": inventory_management,
-                "Demand Forecasting": demand_forecasting,
-                "Replenishment Planning": replenishment_planning,
-                "Seller Management": seller_management,
-                "Order Monitoring": order_monitoring,
-                "AI Insights": ai_insights,
-                "What-if Analysis": what_if_analysis,
-                "Audit & Review": audit_review
-            }
-
-            routes[page].render()
-
-    elif user["role"] == "seller":
-        if page == "Overview":
-            render_seller_dashboard()
-        else:
-            from seller import (
-                product_management, inventory_management,
-                order_management, seller_analytics
-            )
-
-            routes = {
-                "My Products": product_management,
-                "My Inventory": inventory_management,
-                "My Orders": order_management,
-                "Seller Analytics": seller_analytics
-            }
-
-            routes[page].render()
+    st.info(
+        "Monitor products, inventory, demand forecasts, "
+        "sellers, orders, and AI recommendations."
+    )

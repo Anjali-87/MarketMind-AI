@@ -24,8 +24,16 @@ def show_authentication():
 
     with login_tab:
 
-        email = st.text_input("Email Address")
-        password = st.text_input("Password", type="password")
+        email = st.text_input(
+            "Email Address",
+            key="login_email"
+        )
+
+        password = st.text_input(
+            "Password",
+            type="password",
+            key="login_password"
+        )
 
         if st.button("Login", use_container_width=True):
 
@@ -52,16 +60,26 @@ def show_authentication():
 
     with register_tab:
 
-        name = st.text_input("Full Name")
-        new_email = st.text_input("Email Address")
+        name = st.text_input(
+            "Full Name",
+            key="register_name"
+        )
+
+        new_email = st.text_input(
+            "Email Address",
+            key="register_email"
+        )
+
         new_password = st.text_input(
             "Create Password",
-            type="password"
+            type="password",
+            key="register_password"
         )
 
         role = st.selectbox(
             "Account Type",
-            ["customer", "seller"]
+            ["customer", "seller"],
+            key="register_role"
         )
 
         if st.button("Create Account", use_container_width=True):

@@ -10,23 +10,43 @@ def render_admin_dashboard():
 
     st.write("Marketplace Operations Overview")
 
+    # Fetch data from backend
     products = get_api("/products/")
     inventory = get_api("/inventory/")
     low_stock = get_api("/inventory/low-stock")
 
-    def count_records(data):
+    # Count records
+    def count_records(data, possible_keys):
+
         if isinstance(data, list):
             return len(data)
+
         if isinstance(data, dict):
-            for key in ["items", "products", "inventory"]:
+
+            for key in possible_keys:
+
                 if isinstance(data.get(key), list):
                     return len(data[key])
+
         return "—"
 
+    # Display dashboard metrics
     show_metrics([
-        ("Total Products", count_records(products), "Catalogue"),
-        ("Inventory Records", count_records(inventory), "Stock"),
-        ("Low Stock Alerts", count_records(low_stock), "Attention")
+        (
+            "Total Products",
+            count_records(products, ["products", "items"]),
+            "Catalogue"
+        ),
+        (
+            "Inventory Records",
+            count_records(inventory, ["inventory", "items"]),
+            "Stock"
+        ),
+        (
+            "Low Stock Alerts",
+            count_records(low_stock, ["low_stock_items", "items"]),
+            "Attention"
+        )
     ])
 
     st.subheader("Operations Control Center")

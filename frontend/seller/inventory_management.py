@@ -9,7 +9,10 @@ def render():
 
     st.write("Monitor your product stock.")
 
-    inventory = get_api("/seller/inventory/")
+    response = get_api("/inventory/")
+
+    inventory = response.get("inventory", []) if response else []
+
 
     show_table(inventory)
 

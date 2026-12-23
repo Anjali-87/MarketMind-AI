@@ -9,11 +9,17 @@ def render():
 
     st.write("Monitor marketplace order activity.")
 
-    orders = get_api("/orders/")
+    response = get_api("/orders/")
 
-    show_table(orders)
+    if isinstance(response, dict):
+        orders = response.get("orders", [])
+    else:
+        orders = response
 
-    st.info(
-        "Order information requires the corresponding "
-        "FastAPI endpoint."
-    )
+    if orders:
+        st.metric("Total Orders", len(orders))
+
+        st.subheader("Order Details")
+        show_table(orders)
+    else:
+        st.warning("No order records available.")

@@ -9,13 +9,28 @@ def render():
 
     st.write("Monitor marketplace seller performance.")
 
-    sellers = get_api("/sellers/")
+    # Fetch sellers from backend API
+    response = get_api("/sellers/")
 
-    show_table(sellers)
+    # Extract seller records from API response
+    if isinstance(response, dict):
+        sellers = response.get("sellers", [])
+    else:
+        sellers = response
+
+    # Display seller count
+    st.metric("Total Sellers", len(sellers) if sellers else 0)
+
+    # Display seller records
+    if sellers:
+        st.subheader("Seller Details")
+        show_table(sellers)
+    else:
+        st.warning("No seller records available.")
 
     st.subheader("Seller Performance")
 
     st.info(
-        "Seller ratings, sales, fulfilment, and performance "
-        "details will appear after the seller API is connected."
+        "Detailed sales and fulfilment analytics "
+        "will be added in the next development phase."
     )

@@ -33,7 +33,7 @@ def low_stock_alerts():
 
 # Get inventory details of a particular product
 @router.get("/{product_id}")
-def get_inventory_item(product_id: int):
+def get_inventory_item(product_id: str):
 
     inventory = get_all_inventory()
 

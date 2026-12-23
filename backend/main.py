@@ -6,6 +6,9 @@ from backend.routes import inventory
 from backend.routes import forecasting
 from backend.routes import agents
 from backend.routes import audit
+from backend.routes import sellers
+from backend.routes import orders
+from backend.routes import payments
 
 app = FastAPI(
     title="MarketMind AI",
@@ -26,7 +29,9 @@ app.include_router(inventory.router)
 app.include_router(forecasting.router)
 app.include_router(agents.router)
 app.include_router(audit.router)
-
+app.include_router(sellers.router)
+app.include_router(orders.router)
+app.include_router(payments.router)
 
 @app.get("/")
 def home():

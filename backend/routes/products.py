@@ -23,7 +23,7 @@ def get_products():
 
 # Get a product using its ID
 @router.get("/{product_id}")
-def get_product(product_id: int):
+def get_product(product_id: str):
 
     product = get_product_by_id(product_id)
 
